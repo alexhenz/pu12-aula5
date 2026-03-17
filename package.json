@@ -1,0 +1,37 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "tailwindcss": "^3.4.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.20",
+    "vue-tsc": "^2.2.12"
+  },
+  "dependencies": {
+    "@primevue/themes": "^4.5.4",
+    "autoprefixer": "^10.4.27",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "postcss": "^8.5.8",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.5.4",
+    "vue": "^3.5.18",
+    "vue-router": "^4.6.4"
+  }
+}
